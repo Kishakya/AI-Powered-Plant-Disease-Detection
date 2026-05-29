@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.venv/
+venv/
+env/
+
+# Dataset and model artifacts can be large. Keep trained models in releases or Git LFS.
+*.h5
+!models/IT24100853_MobileNetV2.h5
+*.keras
+*.tflite
+*.onnx
+*.pt
+*.pth
+dataset/
+data/
